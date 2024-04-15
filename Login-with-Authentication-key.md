@@ -44,7 +44,7 @@ After run the script:<br/>
 `python NFAuthenticationKey.py` (or python3)<br/>
 Follow the instructions on screen, after you have created the file, you have to open it with Netflix add-on by choosing the login with "Authentication key". Remember to delete the Authentication key file after login.
 
-**DOWNLOAD**: [NFAuthenticationKey_Linux.zip](https://files.fm/u/7ss6eqdyr)
+**DOWNLOAD**: [NFAuthenticationKey_Linux.zip](https://files.fm/f/6nvu5sjf4p)
 
 </p>
 </details>
