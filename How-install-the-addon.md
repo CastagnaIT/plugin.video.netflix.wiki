@@ -65,6 +65,8 @@ so in the terminal run these commands:
 <pre>
 sudo apt install build-essential python3-pip
 pip3 install --user pycryptodomex
+NOTE: If you get following error: "error: externally-managed-environment" use:
+sudo apt install python3-pycryptodome
 
 TO INSTALL INPUTSTREAM ADAPTIVE ADD-ON:
 sudo apt install kodi-inputstream-adaptive
